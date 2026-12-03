@@ -1,0 +1,25 @@
+git add .
+git commit -m "Update project"
+git push
+
+
+
+
+
+
+
+
+https://careers.adobe.com/us/en/intern-and-graduate
+
+
+
+
+
+
+
+
+
+
+https://cloudseed.io/job-openings-for-internship/generative-ai-intern
+
+https://jobs.thermofisher.com/global/en/job/R-01368644/Intern-IT
